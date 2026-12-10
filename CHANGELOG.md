@@ -1,5 +1,13 @@
 # Historial de cambios
 
+## 0.4.0 — 2026-12-10
+
+- Nuevo lenguaje editorial corporativo basado en las dos referencias aportadas por el propietario (Niond y PinHome). Menú lateral claro con selección Pulso, fondo neutro, cabecera discreta, jerarquía tipográfica y espaciado comunes. Se conserva el acceso a todos los módulos.
+- Resumen asimétrico 8/4 columnas: métricas del día, gráfico de actividad semanal derivado de las citas, tabla de agenda, pendientes, equipo y reservas online. Sin cifras inventadas ni tarjetas promocionales ajenas a TURNO.
+- Agenda, tablas, formularios, presupuestos, estadísticas, ajustes, diálogos y reserva pública integrados en el mismo sistema visual. Datos y reglas existentes conservados. No se modifica la escala temporal del calendario. La agenda sigue siendo la pantalla inicial.
+- Contenedor máximo de 1280 px en el panel; márgenes y escala de 8 px adaptados a la densidad de una aplicación de gestión. Títulos operativos de 36 px en lugar de títulos de landing page; etiquetas monoespaciadas selectivas; líneas finas, radios 8 px, sin sombras ornamentales. Movimiento sutil y respeto a movimiento reducido.
+- QA Chromium local: 260 combinaciones de pantalla, ancho y sector sin errores JS ni desbordamiento de página; búsqueda/filtros, nueva cita, bloqueo, ajustes de prueba, reserva y regreso, gráfico, pendientes, detalle desde resumen, equipo y vista cliente comprobados. 150 nombres de funciones previas conservados. Pendientes arrastre físico, persistencia multiusuario, accesibilidad completa y backend. No VPS.
+
 ## 0.3.0 — 2026-12-10
 
 - Aplicación en desarrollo con datos de prueba, sin barra superior de demostración. Restablecimiento en Configuración, selector de sector existente y retorno al panel desde la página de reservas. Etiquetas honestas donde la función sigue siendo local o simulada.

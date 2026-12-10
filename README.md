@@ -1,6 +1,6 @@
 # TURNO — plataforma de reservas y gestión
 
-**v0.3.0 · aplicación en desarrollo con datos de prueba**
+**v0.4.0 · aplicación en desarrollo con datos de prueba**
 
 Construcción de la interfaz del producto comercial TURNO. La versión publicada ejecuta los flujos locales de agenda, reservas, presupuestos y demás módulos en el navegador; todavía no cuenta con backend, autenticación, envío real de avisos ni base de datos compartida. No introduzcas datos personales reales.
 
