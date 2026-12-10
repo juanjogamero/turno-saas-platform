@@ -1,9 +1,9 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "application-frontend-development",
   "reference": "Pulso v6.0 (base histórica)",
   "reference_sha256": "3a35f635eccbb7fa52b12e5ec8ea8d39fabd9ead812cbdd63a1d172e1b9834c0",
   "backend": false,
-  "preview_sha256": "1bb98bfcbcc6e87a25e03e38d848d2764cbb4e02f4f77541bdd9088b84e94b9a",
+  "preview_sha256": "9cb118f28fbf0affce765dd958581185e7d99be4cd7b7fd3bf023eed901bb061",
   "test_data": true
 }
