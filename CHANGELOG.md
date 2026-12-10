@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## 0.2.1 — 2026-12-10
+
+- Agenda con composición fiel a la referencia visual: logotipo y navegación superior, mes con flechas, equipo, acciones, pestañas, buscador y cuadrícula semanal protagonista. Identidad Pulso y tipografía del proyecto.
+- Navegación superior solo en Agenda; acceso a todos los módulos mediante menú. Otras pantallas conservadas. Semana inicial, siete días, escalado temporal 144 px/h, citas con carriles solo si se solapan y color según estado.
+- Buscador y filtros de estado operativos en cuadrícula y lista; no alteran registros ni disponibilidad. Nueva cita en ventana flotante, todos los campos conservados y opciones secundarias desplegables. Vista móvil en lista.
+- QA Chromium local: 15 combinaciones ancho/modo sin desbordamiento de página ni errores JS, tres sectores, búsqueda y filtros, diálogos, creación con notas, navegación y cálculo de arrastre con evento sintético. Se conservan las 139 funciones previas. Pendiente arrastre físico, persistencia completa, accesibilidad y producción. No backend real.
+
 ## 0.2.0 — 2026-12-10
 
 - Agenda rediseñada según referencia visual aportada por el propietario: calendario a todo el ancho, cabecera ligera, controles agrupados y bloques de citas pastel con nombre destacado.

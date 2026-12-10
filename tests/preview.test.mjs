@@ -14,3 +14,5 @@ test('JavaScript integrado válido', () => { const scripts=[...html.matchAll(/<s
 test('flujos de referencia presentes (no prueba funcional)', () => { for(const name of ['openAppt','startBooking','sendQuote','publicView','portalView','render']) assert.match(html,new RegExp('function '+name+'\\(')); });
 
 test('agenda rediseñada y controles conservados', () => { for(const name of ['agenda-redesign','agenda-date-picker','agenda-support','agenda-summary','Filtrar profesional','data-mode="day"','data-mode="list"','dropAppt','openGrid','openBlock','agendaList']) assert.ok(html.includes(name),name); });
+
+test('composición de agenda y filtros de referencia', () => { for(const name of ['agenda-reference','reference-main-nav','reference-tabs','reference-search','reference-advanced','agendaLanes','applyAgendaFilters','data-hour','agendaFilterAttrs','setAgendaTab','setAgendaQuery']) assert.ok(html.includes(name),name); });
