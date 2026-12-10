@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## 0.2.2 — 2026-12-10
+
+- Recuperado el menú lateral original a petición del propietario; agenda de referencia integrada en el espacio de trabajo común. Sin navegación superior duplicada. En móvil se conserva la navegación inferior original.
+- Se mantienen calendario, escala temporal, colores, buscador, pestañas, filtros y formulario flotante. Ajuste de anchura y espaciado; desplazamiento interno del calendario cuando es necesario. Sin cambios en lógica de negocio ni otras pantallas.
+- QA Chromium local: 15 combinaciones ancho/modo con páginas nuevas, navegación por todos los módulos de los tres sectores, búsqueda/filtro y apertura/cierre de nueva cita, sin errores JavaScript ni desbordamiento de página. Pendientes pruebas completas de arrastre y persistencia y accesibilidad.
+
 ## 0.2.1 — 2026-12-10
 
 - Agenda con composición fiel a la referencia visual: logotipo y navegación superior, mes con flechas, equipo, acciones, pestañas, buscador y cuadrícula semanal protagonista. Identidad Pulso y tipografía del proyecto.
