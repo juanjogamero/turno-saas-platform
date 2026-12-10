@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## 0.4.1 — 2026-12-10
+
+- Rediseño de secciones orientado a tareas: un espacio de trabajo blanco, menú lateral Pulso neutro, encabezado compacto y separadores finos; sin mosaicos de tarjetas repetidas.
+- Resumen con métricas en una línea, citas del día como contenido principal y actividad semanal secundaria. Clientes, servicios, presupuestos, pendientes y trabajos con superficies de listado; importación/exportación de clientes agrupada en la barra y contador de búsqueda actualizado.
+- Configuración con navegación interna; equipo y recursos, comunicaciones y fidelización con pestañas funcionales que mantienen los formularios existentes. La redacción de una comunicación se conserva al cambiar de pestaña dentro del mismo renderizado. Estadísticas, puesta en marcha y página pública con composiciones específicas. Agenda conserva vistas, escala temporal y acciones.
+- QA Chromium local: 485 renderizados de pantallas y apartados, 5 anchuras, 3 sectores, sin desbordamiento de página ni errores JS. Siete comprobaciones de interacción: detalle desde resumen, búsqueda/contador y CSV, configuración, borrador entre pestañas, alta de recursos, apertura/cierre de nueva cita, inicio de reserva. No implica pruebas exhaustivas de guardado, persistencia, arrastre, accesibilidad o producción. Sin backend ni VPS.
+
 ## 0.4.0 — 2026-12-10
 
 - Nuevo lenguaje editorial corporativo basado en las dos referencias aportadas por el propietario (Niond y PinHome). Menú lateral claro con selección Pulso, fondo neutro, cabecera discreta, jerarquía tipográfica y espaciado comunes. Se conserva el acceso a todos los módulos.

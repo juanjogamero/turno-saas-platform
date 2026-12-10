@@ -21,4 +21,6 @@ test('agenda conserva la navegación lateral común', () => { assert.ok(html.inc
 
 test('interfaz de producto sin barra de demostración', () => { assert.ok(!html.includes('<div class="demo">')); assert.ok(!html.includes("document.getElementById('switch').innerHTML")); assert.ok(html.includes('Entorno de pruebas')); assert.ok(html.includes('Volver al panel')); assert.ok(html.includes('calendar-command')); assert.ok(html.includes('Estado de la cita')); assert.equal(version.test_data,true); });
 
-test('sistema editorial y resumen operativo', () => { for(const name of ['editor-overview','editor-primary','editor-rail','editor-metrics','function editorialChart','editorialLink','syncEditorialHeader','prefers-reduced-motion','Versión 0.4.0','max-width:1280px']) assert.ok(html.includes(name),name); });
+test('sistema editorial y resumen operativo', () => { for(const name of ['editor-overview','editor-primary','editor-rail','editor-metrics','function editorialChart','editorialLink','syncEditorialHeader','prefers-reduced-motion','Versión 0.4.1','max-width:1280px']) assert.ok(html.includes(name),name); });
+
+test('espacios de trabajo específicos por sección', () => { for(const name of ['function workspaceTabs','function workspaceSection','module-workspace','module-pane','directory-tools','work-list','work-analytics','work-setup','work-public','workspaceSelection']) assert.ok(html.includes(name),name); });
