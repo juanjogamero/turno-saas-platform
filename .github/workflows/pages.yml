@@ -1,4 +1,4 @@
-name: TURNO · Demostración
+name: TURNO · Aplicación en desarrollo
 on:
   push:
     branches: [main]
@@ -36,6 +36,6 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: preview
-      - name: Publicar demostración
+      - name: Publicar aplicación en desarrollo
         id: deployment
         uses: actions/deploy-pages@v4
