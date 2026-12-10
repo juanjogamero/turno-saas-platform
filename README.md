@@ -1,21 +1,21 @@
 # TURNO — plataforma de reservas y gestión
 
-**v0.2.2 · demostración de desarrollo**
+**v0.3.0 · aplicación en desarrollo con datos de prueba**
 
-Prototipo navegable con datos ficticios. Permite revisar diseño Pulso y flujos de agenda, reservas, presupuestos y módulos existentes. No es un servicio comercial ni tiene backend, autenticación, envío real de avisos o base de datos compartida. No introduzcas datos personales reales.
+Construcción de la interfaz del producto comercial TURNO. La versión publicada ejecuta los flujos locales de agenda, reservas, presupuestos y demás módulos en el navegador; todavía no cuenta con backend, autenticación, envío real de avisos ni base de datos compartida. No introduzcas datos personales reales.
 
 ## Vista previa
 
-El directorio `preview/` contiene la demo estática que se publica mediante GitHub Pages. La demo parte de Pulso v6.0, conservada en el commit de v0.1.0. v0.2.0 rediseña la agenda; v0.2.1 aplica la composición superior de la referencia aportada por el propietario, conservando el acceso al resto de módulos. v0.2.2 recupera el menú lateral original, sin alterar el nuevo calendario. El SHA-256 de la versión actual y de la referencia histórica figuran en VERSION.json. Se ejecuta en el navegador; los cambios locales no se comparten entre personas.
+https://juanjogamero.github.io/turno-saas-platform/
+
+GitHub Pages sirve la aplicación frontend estática desde `preview/`. Los datos de prueba se conservan localmente cuando el navegador lo permite. La selección de sector y el restablecimiento de datos están en Configuración. El panel permite abrir la página de reservas y volver desde ella. El SHA-256 de la versión y la referencia histórica figuran en `VERSION.json`.
 
 ## Desarrollo
 
-- `preview/`: demostración estática.
-- `tests/`: comprobaciones automatizadas de la referencia.
-- `docs/`: proceso de trabajo público, sin información privada de infraestructura.
-- `.github/workflows/`: validación y publicación de la demo.
+- `preview/`: interfaz de producto en desarrollo con datos de prueba.
+- `tests/`: comprobaciones automatizadas de integridad, sintaxis y estructura.
+- `docs/`: método de trabajo y decisiones públicas de diseño.
+- `.github/workflows/`: validación y publicación del frontend.
 - `CHANGELOG.md` y `VERSION.json`: historial y versión.
 
-Ejecutar `npm test` con Node.js 24 LTS (no requiere instalar dependencias). La aplicación real con Next.js, TypeScript y PostgreSQL se incorporará en fases separadas tras validar el diseño y los requisitos. No se configura ningún servidor de producción.
-
-GitHub Pages solo aloja esta demostración estática, no el SaaS comercial. Código de demostración visible públicamente; no subir secretos, datos de clientes, información privada ni copias de bases de datos.
+Ejecutar `npm test` con Node.js 24 LTS (sin dependencias). Next.js, TypeScript y PostgreSQL se integrarán en fases separadas; GitHub Pages no ejecuta el backend. El VPS de producción no se modifica durante el desarrollo. No publicar secretos, datos de clientes, información privada ni copias de bases de datos.

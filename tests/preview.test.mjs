@@ -18,3 +18,5 @@ test('agenda rediseñada y controles conservados', () => { for(const name of ['a
 test('composición de agenda y filtros de referencia', () => { for(const name of ['agenda-reference','reference-main-nav','reference-tabs','reference-search','reference-advanced','agendaLanes','applyAgendaFilters','data-hour','agendaFilterAttrs','setAgendaTab','setAgendaQuery']) assert.ok(html.includes(name),name); });
 
 test('agenda conserva la navegación lateral común', () => { assert.ok(html.includes('const agendaLegacyBiz=biz;biz=agendaLegacyBiz;')); assert.ok(html.includes('agenda-reference agenda-with-sidebar')); assert.ok(html.includes('<aside class="sidebar">')); });
+
+test('interfaz de producto sin barra de demostración', () => { assert.ok(!html.includes('<div class="demo">')); assert.ok(!html.includes("document.getElementById('switch').innerHTML")); assert.ok(html.includes('Entorno de pruebas')); assert.ok(html.includes('Volver al panel')); assert.ok(html.includes('calendar-command')); assert.ok(html.includes('Estado de la cita')); assert.equal(version.test_data,true); });

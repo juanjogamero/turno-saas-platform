@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## 0.3.0 — 2026-12-10
+
+- Aplicación en desarrollo con datos de prueba, sin barra superior de demostración. Restablecimiento en Configuración, selector de sector existente y retorno al panel desde la página de reservas. Etiquetas honestas donde la función sigue siendo local o simulada.
+- Rediseño global con identidad Pulso: navegación lateral conservada, superficies blancas, menos contenedores, jerarquía tipográfica y espaciado consistentes, formularios, tablas, estados, estadísticas, diálogos y reserva pública más limpios. Inspiración en patrones de Fresha, Booksy y Linear, sin copiar marca ni activos.
+- Agenda con título y acciones explícitas, navegación de fecha, búsqueda y filtros de profesional/estado, vistas día/semana/lista, escala 104 px/h, actividades secundarias desplegables. Todos los módulos y reglas previas conservados; 150 nombres de funciones conservados.
+- QA Chromium: 260 combinaciones pantalla/ancho/sector, sin errores JS ni overflow de página; búsqueda y estado, nueva cita guardada, bloqueo abierto, configuración de pruebas, reserva pública confirmada y regreso al panel. Pendientes pruebas completas de arrastre, persistencia multiusuario, accesibilidad y backend. No VPS.
+
 ## 0.2.2 — 2026-12-10
 
 - Recuperado el menú lateral original a petición del propietario; agenda de referencia integrada en el espacio de trabajo común. Sin navegación superior duplicada. En móvil se conserva la navegación inferior original.
