@@ -1,16 +1,18 @@
-# Sistema de diseño · v0.3.0
+# Sistema de diseño · v0.4.0
 
 Estado: propuesta visual pendiente de revisión; paleta Pulso aprobada, logotipo provisional y menú lateral fijo en escritorio.
 
-## Referencias consultadas el 10/12/2026
+## Referencias
 
-- Fresha: https://www.fresha.com/help-center/knowledge-base/calendar/102254-how-you-see-your-calendar — vistas diarias, semanales y lista según tarea.
-- Fresha: https://www.fresha.com/help-center/knowledge-base/calendar/101436-filter-your-calendar — filtros de equipo y detalles sin modificar disponibilidad.
-- Booksy: https://support.booksy.com/hc/es-es/articles/16463655123346--Puedo-personalizar-mi-calendario — personalización del calendario.
-- Linear: https://linear.app/now/behind-the-latest-design-refresh — reducir ruido, navegación consistente y acciones predecibles.
+Dos capturas proporcionadas por el propietario (Niond y PinHome), utilizadas para composición, navegación, jerarquía, métricas y listados. No se copian logotipos, textos, ilustraciones ni recursos ajenos. Se mantiene la investigación anterior de Fresha, Booksy y Linear recogida en la versión v0.3.0 del historial Git.
 
-## Aplicación
+## Sistema editorial
 
-Paleta Pulso conservada: azul #2447C6, tinta y navegación #17233B, fondo secundario #F3F5F9, blanco #FFFFFF, borde #D8DFE9, texto secundario #536078, selección #E9EEFF. Estados semánticos conservados. Fuente del sistema. Títulos 30/37.5, sección 21, cuerpo 14, metadatos 12; controles principales 44 px. Radios 8–12 px; sin sombras decorativas. Panel lateral 224 px, 204 px intermedio, 64 px compacto; navegación inferior móvil. En agenda, 7 días, mínimo 128 px/columna, eje 64 px, 104 px/h. Bloqueos rayados y citas con color semántico más texto completo en detalle. No copiar marcas, recursos gráficos ni código de terceros.
+- Paleta Pulso: acento #2447C6, tinta #17233B, fondo #F3F5F9, blanco #FFFFFF, borde #D8DFE9, texto secundario #536078, selección #E9EEFF. Estados semánticos conservados. Variante de navegación clara propuesta (anteriormente azul oscuro), selección azul.
+- Contenedor de panel máximo 1280 px; retícula de 12 columnas, composición de resumen 8/4, columnas adaptativas. Espaciado de 8 px y variaciones justificadas para controles; márgenes de escritorio 40–80 px según ancho, agenda 32–48, tablet 24, móvil 16–24. Sidebar 224 px, intermedio 208, compacto 64. Navegación inferior móvil.
+- Fuente de sistema, títulos de página 36/39 y móvil 30 px, sección 22, cuerpo 14; etiquetas selectivas monoespaciadas 12 px. Números tabulares. Párrafos máximo 65ch. Controles principales 44 px.
+- Superficies blancas, bordes de 1 px, radios 8 px, sombras solo overlays; color azul reservado a selección y acción. Gráficos con datos de las citas y distinción entre valor reservado y completado; no son cobros.
+- Agenda conserva siete días, 104 px/h, eje 64 px, mínimos de columna 128 px, filtros y búsqueda, lista móvil. Se preservan los módulos y acciones previos.
+- Transiciones discretas de 300–350 ms con curva cúbica (0.16,1,0.3,1), entrada corta del resumen, encabezado con efecto de desplazamiento real y respeto a prefers-reduced-motion. No rebotes, brillo radial ni animaciones que retrasen tareas.
 
-La aplicación publicada continúa usando datos de prueba locales. El cambio no introduce backend ni nuevas reglas de negocio. Pendientes validación visual, zoom y lectores de pantalla, pruebas físicas de arrastre y flujos completos.
+Se adaptan los tamaños de títulos, grandes separaciones verticales y márgenes propuestos por el propietario a la densidad operativa de un software de gestión: se evita trasladar literalmente las proporciones de una landing page al calendario y a tablas. No se incorporan promociones ni componentes decorativos. La aplicación publicada sigue siendo frontend de desarrollo con datos locales de prueba, no backend real. Pendientes revisión visual, zoom y lectores de pantalla, arrastre y flujos completos.
