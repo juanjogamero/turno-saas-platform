@@ -1,12 +1,12 @@
 # TURNO — plataforma de reservas y gestión
 
-**v0.1.0 · demostración de desarrollo**
+**v0.2.0 · demostración de desarrollo**
 
 Prototipo navegable con datos ficticios. Permite revisar diseño Pulso y flujos de agenda, reservas, presupuestos y módulos existentes. No es un servicio comercial ni tiene backend, autenticación, envío real de avisos o base de datos compartida. No introduzcas datos personales reales.
 
 ## Vista previa
 
-El directorio `preview/` contiene la demo estática que se publica mediante GitHub Pages. El archivo HTML es la referencia Pulso v6.0 conservada íntegramente (SHA-256 indicado en VERSION.json). Se ejecuta en el navegador; los cambios locales no se comparten entre personas.
+El directorio `preview/` contiene la demo estática que se publica mediante GitHub Pages. La demo parte de Pulso v6.0, conservada en el commit de v0.1.0. v0.2.0 rediseña únicamente la agenda. El SHA-256 de la versión actual y de la referencia histórica figuran en VERSION.json. Se ejecuta en el navegador; los cambios locales no se comparten entre personas.
 
 ## Desarrollo
 

@@ -8,7 +8,9 @@ const html = raw.toString('utf8');
 const version = JSON.parse(readFileSync(new URL('../VERSION.json', import.meta.url), 'utf8'));
 const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 test('versión coherente', () => { assert.equal(version.version,pkg.version); assert.equal(version.backend,false); });
-test('integridad de la referencia Pulso', () => { assert.equal(createHash('sha256').update(raw).digest('hex'),version.reference_sha256); });
+test('integridad de la versión publicada', () => { assert.equal(createHash('sha256').update(raw).digest('hex'),version.preview_sha256 ?? version.reference_sha256); });
 test('HTML en español y adaptable', () => { assert.match(html,/<html lang="es">/); assert.match(html,/name="viewport"/); assert.match(html,/#2447C6/); assert.match(html,/id="app"/); });
 test('JavaScript integrado válido', () => { const scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)]; assert.ok(scripts.length); for(const [,script] of scripts)new vm.Script(script); });
 test('flujos de referencia presentes (no prueba funcional)', () => { for(const name of ['openAppt','startBooking','sendQuote','publicView','portalView','render']) assert.match(html,new RegExp('function '+name+'\\(')); });
+
+test('agenda rediseñada y controles conservados', () => { for(const name of ['agenda-redesign','agenda-date-picker','agenda-support','agenda-summary','Filtrar profesional','data-mode="day"','data-mode="list"','dropAppt','openGrid','openBlock','agendaList']) assert.ok(html.includes(name),name); });
