@@ -23,6 +23,7 @@ jobs:
     permissions:
       contents: read
       pages: write
+      actions: read
       id-token: write
     environment:
       name: github-pages
@@ -36,6 +37,21 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: preview
+          name: github-pages-${{ github.run_attempt }}
+      - name: Confirmar disponibilidad del paquete
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for attempt in $(seq 1 12); do
+            count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=${ARTIFACT_NAME}" --jq '.artifacts | length') || count=0
+            if [ "$count" = 1 ]; then exit 0; fi
+            sleep 5
+          done
+          echo 'El paquete aún no está disponible para Pages.' >&2
+          exit 1
       - name: Publicar aplicación en desarrollo
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
