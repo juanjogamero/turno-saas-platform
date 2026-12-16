@@ -1,5 +1,17 @@
 # Historial de cambios
 
+## 0.6.0 — 2026-12-16
+
+- Resumen rediseñado como panel de jornada: línea de síntesis en lugar de tres indicadores, tablero de ocupación por profesional (tramos reales de las citas, pulsables), lista de citas con la siguiente destacada, y columna con Siguiente cita, Bandeja de trabajo y Reservas online. Mismos datos y acciones; la actividad semanal pasa a lo último.
+- Agenda: una sola barra de herramientas, cabecera de día con día de la semana y número (hoy en círculo de acento), citas confirmadas en azul Pulso, pendientes en ámbar y completadas en neutro, sin barras laterales.
+- Móvil: la siguiente cita encabeza el resumen. Sin cambios en reglas de negocio ni backend. Pruebas: 11 de 11, más seis interacciones locales (detalle desde tablero, lista y tarjeta, pendientes, vista día, cita de agenda) sin errores JS.
+
+## 0.5.0 — 2026-12-16
+
+- Capa visual corporativa (solo presentación; sin cambios de datos, reglas ni funciones): tipografía propia Geist autoalojada (OFL, sin servicios externos), lateral de tinta Pulso con marca completa e indicador de sección activa, hoja de trabajo clara con esquina redondeada, estados como punto + texto en lugar de etiquetas de color, tablas sin cabecera gris y con acciones discretas, columna de hoy en la agenda marcada con línea de acento, controles y superposiciones afinados.
+- Corrección: el buscador de la agenda ocupaba 250 px de alto en móvil.
+- Pendiente de validación del propietario: dirección visual (lateral oscuro frente a claro), accesibilidad con lectores y zoom. Sin backend ni VPS.
+
 ## 0.4.1 — 2026-12-10
 
 - Rediseño de secciones orientado a tareas: un espacio de trabajo blanco, menú lateral Pulso neutro, encabezado compacto y separadores finos; sin mosaicos de tarjetas repetidas.
