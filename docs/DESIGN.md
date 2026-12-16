@@ -28,3 +28,7 @@ Se abandona el patrón de mosaicos repetidos. Superficie continua blanca, latera
 - Agenda: superficie de trabajo continua, cuadrícula sin marco redondeado, controles compactos; no se modifica escala temporal, asignación ni disponibilidad. En móvil se mantienen la lista y menú inferior.
 
 QA: 485 comprobaciones de render y 7 interacciones locales. Pendientes revisión del propietario, zoom/lectores, guardado integral, persistencia y arrastre real. No se declara accesibilidad certificada. No VPS.
+
+## v0.5.0 — capa corporativa (propuesta)
+
+Lateral de tinta #17233B (el acento sobre oscuro usa el tono derivado #9DB1F5), hoja de trabajo blanca con esquina de 18 px, tipografía Geist (variable, autoalojada en preview/fonts, licencia OFL), números tabulares, estados con punto y texto, cabeceras de tabla en mayúsculas pequeñas sin fondo, hoy en agenda con línea de acento. Sin degradados ni sombras salvo diálogos. Alternativa pendiente de decisión: lateral claro (v0.4.1) con el resto de la capa.
